@@ -22,7 +22,7 @@ Community files and templates are inherited; do not duplicate them locally.
 Update that pin when the organization updates its standard.
 Python CI generates coverage and uploads it with GitHub OIDC, without a stored upload token.
 The local link checker is a quick offline check; it does not replace the shared checks or external link validation.
-Dependabot groups GitHub Actions updates into one weekly pull request.
+Dependabot groups GitHub Actions updates into one monthly pull request.
 
 Repository settings, required branch checks and Zenodo integration live outside Git.
 Audit them separately.
