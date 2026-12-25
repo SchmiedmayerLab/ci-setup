@@ -307,7 +307,7 @@ jobs:
     # ARM64 on Apple Silicon, X64 on an Intel Mac; plus labels from config.toml
     runs-on: [self-hosted, macOS, ARM64]
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - run: xcodebuild build -scheme MyApp -derivedDataPath "$GITHUB_WORKSPACE/.derived-data"
 ```
 
